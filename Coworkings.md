@@ -28,6 +28,10 @@ begin_work, end_work - working time from begin_work to end_work
 
         "address": "addr",
 
+        "lat": 23.0323,
+   
+        "lng": 55.2223,
+
         "description": "ddd",
 
         "contacts": "vk.com",
@@ -83,6 +87,10 @@ begin_work, end_work - working time from begin_work to end_work
         "short_name": "aa",
 
         "address": "addr",
+
+        "lat": 23.0323,
+   
+        "lng": 55.2223,
 
         "description": "ddd",
 
@@ -227,6 +235,10 @@ Day - Sunday, Monday, Tuesday ... etc
 
         "address": "addr",
 
+        "lat": 23.0323,
+   
+        "lng": 55.2223,
+
         "description": "ddd",
 
         "contacts": "vk.com",
@@ -323,6 +335,10 @@ Day - Sunday, Monday, Tuesday ... etc
         "short_name": "aa",
 
         "address": "addr",
+
+        "lat": 23.0323,
+   
+        "lng": 55.2223,
 
         "description": "ddd",
 
