@@ -1,0 +1,263 @@
+# Get: 
+
+**Route:** /users/get/<user_id>
+
+**Request:** GET
+
+**Results:**
+
+* 200 - Ok:
+
+
+{
+
+        "id": 35,
+
+        "email": "admin",
+
+        "first_name": null,
+
+        "last_name": null,
+
+        "phone": null,
+
+        "image_id": null,
+
+        "created_at": "2017-09-22T14:48:25.090Z",
+
+        "updated_at": "2017-09-22T14:48:25.090Z",
+
+        "address": null,
+
+        "coworking_id": null
+
+}
+
+404 - Not found
+
+# Get all: 
+
+**Route:** /users/get_all
+
+**Request:** GET
+
+**Params:** ?limit=1&offset=10
+
+**Results:**
+
+* 200 - Ok:
+
+{   
+
+   [
+
+      {
+
+        "id": 35,
+
+        "email": "admin",
+
+        "first_name": null,
+
+        "last_name": null,
+
+        "phone": null,
+
+        "image_id": null,
+
+        "created_at": "2017-09-22T14:48:25.090Z",
+
+        "updated_at": "2017-09-22T14:48:25.090Z",
+
+        "address": null,
+
+        "coworking_id": null
+
+      },
+
+      {
+
+        "id": 35,
+
+        "email": "admin",
+
+        "first_name": null,
+
+        "last_name": null,
+
+        "phone": null,
+
+        "image_id": 3,
+
+        "created_at": "2017-09-22T14:48:25.090Z",
+
+        "updated_at": "2017-09-22T14:48:25.090Z",
+
+        "address": "Donetsk",
+
+        "coworking_id": 2
+
+    }
+
+  ]
+
+}
+#
+
+#Get me
+
+**Route:** /users/get_me
+
+**Request:** GET
+
+**Headers:** [Authorization: token]
+
+**Results:**
+
+* 200 - Ok:
+
+{   
+
+        "id": 35,
+
+        "email": "admin",
+
+        "first_name": null,
+
+        "last_name": null,
+
+        "phone": null,
+
+        "image_id": 3,
+
+        "created_at": "2017-09-22T14:48:25.090Z",
+
+        "updated_at": "2017-09-22T14:48:25.090Z",
+
+        "address": "Donetsk",
+
+        "coworking_id": 2
+
+}
+
+* 403 - Forbidden
+
+# Create:
+ 
+**Route:** /users/create
+
+**Request:** POST
+
+**Body:**
+
+{   
+
+        "email": "admin",
+
+        "password": "password",
+
+        "password_confirmation": "password",
+
+        "first_name": null,
+
+        "last_name": null,
+
+        "phone": null,
+
+        "image": "base64",
+
+        "address": "Donetsk"
+   
+}
+
+
+**Results:**
+
+* 200 - Ok:
+
+{   
+
+        "id": 35,
+
+        "email": "admin",
+
+        "first_name": null,
+
+        "last_name": null,
+
+        "phone": null,
+
+        "image_id": 3,
+
+        "created_at": "2017-09-22T14:48:25.090Z",
+
+        "updated_at": "2017-09-22T14:48:25.090Z",
+
+        "address": "Donetsk",
+
+        "coworking_id": null
+
+}
+
+
+# Update:
+ 
+**Route:** /users/update/<id>
+
+**Request:** PUT
+
+**Body:**
+
+For client users:
+
+{   
+
+       "email": "admin",
+
+        "old_password": "password",
+
+        "password": "password",
+
+        "password_confirmation": "password",
+
+        "first_name": null,
+
+        "last_name": null,
+
+        "phone": null,
+
+        "image": "base64",
+
+        "address": "Donetsk"
+  
+}
+
+**Results:**
+
+* 200 - Ok:
+
+{   
+
+        "id": 35,
+
+        "email": "admin",
+
+        "first_name": null,
+
+        "last_name": null,
+
+        "phone": null,
+
+        "image_id": 3,
+
+        "created_at": "2017-09-22T14:48:25.090Z",
+
+        "updated_at": "2017-09-22T14:48:25.090Z",
+
+        "address": "Donetsk",
+
+        "coworking_id": null
+
+}
+
+* 403 - Forbidden
