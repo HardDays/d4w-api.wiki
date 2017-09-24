@@ -144,9 +144,9 @@
 
 # Get my bookings: 
 
-**Route:** /bookings/get_my_bookings
+**Route:** /users/get_my_bookings
 
-**Params:** ?limit=1&offset=10
+**Params:** ?limit=1&offset=10&date=25.03.2017
 
 **Request:** GET
 
