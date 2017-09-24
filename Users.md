@@ -142,6 +142,52 @@
 
 * 403 - Forbidden
 
+# Get my bookings: 
+
+**Route:** /bookings/get_my_bookings
+
+**Params:** ?limit=1&offset=10
+
+**Request:** GET
+
+**Headers:** [Authorization: token]
+
+**Results:**
+
+* 200 - Ok:
+
+
+[
+
+      {
+
+        "id": 25,
+
+        "coworking_id": 13,
+
+        "user_id": 35,
+
+        "confirmed": false,
+
+        "begin_work": "09:30",
+
+        "end_work": "15:00",
+
+        "date": "2017-09-25T00:00:00.000Z",
+
+        "created_at": "2017-09-24T09:21:07.287Z",
+
+        "updated_at": "2017-09-24T09:21:07.287Z"
+
+     },
+
+]
+
+
+
+* 403 - Forbidden
+
+
 # Create:
  
 **Route:** /users/create
