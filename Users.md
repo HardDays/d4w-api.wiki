@@ -202,13 +202,13 @@
 
 # Update:
  
-**Route:** /users/update/<id>
+**Route:** /users/update_me
 
 **Request:** PUT
 
-**Body:**
+**Headers:** [Authorization: token]
 
-For client users:
+**Body:**
 
 {   
 
