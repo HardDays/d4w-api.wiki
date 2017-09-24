@@ -1,4 +1,4 @@
-Errors returned as:
+Errors returned with 422 status as:
 
 {
 
