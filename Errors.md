@@ -1,0 +1,23 @@
+Errors returned as:
+
+{
+
+   "field1" : [ERR1, ERR2, ...],
+
+   "field2" : [ERR]
+
+}
+
+Possible values for errors:
+
+"EMPTY_FIELD" - value should be not null
+
+"TOO_SHORT" - small length
+
+"TOO_LONG" - too long
+
+"INVALID" - not valid
+
+"ALREADY_TAKEN" - value already exists
+
+"NOT_MACHED" - sent values not matched (passwords, etc)
