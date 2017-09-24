@@ -1,6 +1,6 @@
-# Get
+# Get all
  
-**Route:** /coworkings/get/<coworking_id>
+**Route:** /coworkings/get_all
 
 **Request:** GET
 
@@ -11,6 +11,64 @@
 free=true and date should be together
 
 begin_work, end_work - working time from begin_work to end_work
+
+**Results:**
+
+* 200 - Ok:
+
+[
+
+    {   
+        
+        "id": 25,
+
+        "full_name": "ds",
+
+        "short_name": "aa",
+
+        "address": "addr",
+
+        "description": "ddd",
+
+        "contacts": "vk.com",
+
+        "additional_info": "pe4enki",
+
+        "price": 228,
+      
+        "capacity": 5,
+
+        "working_days": [
+
+            {
+
+                "day": "Monday",
+
+                "begin_work": "11:30",
+
+                "end_work": "15:30"
+
+            }
+
+        ],
+
+        "creator_id": 1,
+
+        "created_at": "2017-09-24T09:21:07.287Z",
+
+        "updated_at": "2017-09-24T09:21:07.287Z"
+
+    },
+
+]
+
+# Get
+ 
+**Route:** /coworkings/get/<coworking_id>
+
+**Request:** GET
+
+**Headers:** [Authorization: token]
 
 **Results:**
 
@@ -58,6 +116,50 @@ begin_work, end_work - working time from begin_work to end_work
 }
 
 404 - Not found
+
+# Get coworking bookings 
+
+**Route:** /bookings/get_bookings/<coworking_id>
+
+**Params:** ?limit=1&offset=10&date=date
+
+**Request:** GET
+
+**Headers:** [Authorization: token]
+
+**Results:**
+
+* 200 - Ok:
+
+
+[
+
+      {
+
+          "id": 25,
+
+          "coworking_id": 13,
+
+          "user_id": 35,
+
+          "confirmed": false,
+
+          "begin_work": "09:30",
+
+          "end_work": "15:00",
+
+          "date": "2017-01-21T00:00:00.000Z",
+
+          "created_at": "2017-09-24T09:21:07.287Z",
+
+         "updated_at": "2017-09-24T09:21:07.287Z"
+
+       },
+
+]
+
+
+* 403 - Unauthorized
 
 # Create
  
@@ -156,3 +258,103 @@ Day - Sunday, Monday, Tuesday ... etc
         "updated_at": "2017-09-24T09:21:07.287Z"
 }
 
+# Update
+ 
+**Route:** /coworkings/update/<coworking_id>
+
+**Request:** PUT
+
+**Headers:** [Authorization: token]
+
+**Body:**
+
+Day - Sunday, Monday, Tuesday ... etc
+
+{    
+
+        "email": "email",
+
+        "password": "password",
+
+        "password_confirmation": "password",
+
+        "full_name": "ds",
+
+        "short_name": "aa",
+
+        "address": "addr",
+
+        "description": "ddd",
+
+        "contacts": "vk.com",
+
+        "additional_info": "pe4enki",
+
+        "price": 228,
+      
+        "capacity": 5,
+
+        "working_days": [
+
+            {
+
+                "day": "Monday",
+
+                "begin_work": "11:30",
+
+                "end_work": "15:30"
+
+            }
+
+        ]
+    
+}
+
+**Results:**
+
+* 200 - Ok:
+
+{   
+        
+        "id": 25,
+
+        "full_name": "ds",
+
+        "short_name": "aa",
+
+        "address": "addr",
+
+        "description": "ddd",
+
+        "contacts": "vk.com",
+
+        "additional_info": "pe4enki",
+
+        "price": 228,
+      
+        "capacity": 5,
+
+        "working_days": [
+
+            {
+
+                "day": "Monday",
+
+                "begin_work": "11:30",
+
+                "end_work": "15:30"
+
+            }
+
+        ],
+
+        "creator_id": 1,
+
+        "created_at": "2017-09-24T09:21:07.287Z",
+
+        "updated_at": "2017-09-24T09:21:07.287Z"
+}
+
+403 - Forbidden
+
+404 - Not found
