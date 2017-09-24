@@ -20,4 +20,10 @@ Possible values for errors:
 
 "ALREADY_TAKEN" - value already exists
 
+"WRONG_TIME" - wrong time
+
+"WRONG_DATE" - wrong date
+
+"LIMIT_REACHED" - maximum limit reached
+
 "NOT_MACHED" - sent values not matched (passwords, etc)
