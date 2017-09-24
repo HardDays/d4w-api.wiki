@@ -46,8 +46,6 @@
 
 * 403 - Forbidden
 
-* 422 - error in fields, or max number of bookings per day reached
-
 # Validate booking:
  
 **Route:** /bookings/validate_booking
