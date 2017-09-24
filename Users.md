@@ -1,4 +1,4 @@
-# Get: 
+# Get
 
 **Route:** /users/get/<user_id>
 
@@ -35,7 +35,7 @@
 
 404 - Not found
 
-# Get all: 
+# Get all
 
 **Route:** /users/get_all
 
@@ -200,7 +200,7 @@
 }
 
 
-# Update:
+# Update Me
  
 **Route:** /users/update_me
 
