@@ -6,7 +6,7 @@
 
 **Headers:** [Authorization: token]
 
-**Params:** ?limit=10&offset=10&creator_id=1&full_name=aaa&description=bbb&address=ccc&additional_info=ddd&begin_work=10:20&end_work=15:30&working_days[]=Monday&working_days[]=Sunday&free=true&date=25.01.1994&lat=10.2&lng=20.3&radius=1
+**Params:** ?limit=10&offset=10&creator_id=1&full_name=aaa&description=bbb&address=ccc&additional_info=ddd&begin_work=10:20&end_work=15:30&working_days[]=Monday&working_days[]=Sunday&free=true&date=25.01.1994&lat=10.2&lng=20.3&radius=1&category[]=cat&sub_category[]=sub_cat
 
 radius in km
 
@@ -45,6 +45,10 @@ begin_work, end_work - working time from begin_work to end_work
         "price": 228,
       
         "capacity": 5,
+
+        "category": "cat",
+
+        "sub_category": "sub_cat",
 
         "working_days": [
 
@@ -105,6 +109,14 @@ begin_work, end_work - working time from begin_work to end_work
         "price": 228,
       
         "capacity": 5,
+
+        "category": "cat",
+
+        "sub_category": "sub_cat",
+
+        "category": "cat",
+
+        "sub_category": "sub_cat",
 
         "working_days": [
 
