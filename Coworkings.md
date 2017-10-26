@@ -6,7 +6,7 @@
 
 **Headers:** [Authorization: token]
 
-**Params:** ?limit=10&offset=10&creator_id=1&full_name=aaa&description=bbb&address=ccc&additional_info=ddd&begin_work=10:20&end_work=15:30&working_days[]=Monday&working_days[]=Sunday&free=true&date=25.01.1994&lat=10.2&lng=20.3&radius=1&category[]=cat&sub_category[]=sub_cat
+**Params:** ?limit=10&offset=10&creator_id=1&full_name=aaa&description=bbb&address=ccc&additional_info=ddd&begin_work=10:20&end_work=15:30&working_days[]=Monday&working_days[]=Sunday&free=true&date=25.01.1994&lat=10.2&lng=20.3&radius=1
 
 radius in km
 
@@ -63,6 +63,10 @@ begin_work, end_work - working time from begin_work to end_work
             }
 
         ],
+
+        "amenties": ["free_coffee", "coffee", "free_printing", "conference_room", "outdoor_space", "extra_monitor", "nap_room", "pet_friendly", "kitchen", "bike_storage", "free_parking", "parking", "snacks", "whiteboards", "standing_desk", "mail_service", "phone_booth"],
+
+        "images": [id1, id2, ...],
 
         "creator_id": 1,
 
@@ -131,6 +135,10 @@ begin_work, end_work - working time from begin_work to end_work
             }
 
         ],
+
+        "amenties": ["free_coffee", "coffee", "free_printing", "conference_room", "outdoor_space", "extra_monitor", "nap_room", "pet_friendly", "kitchen", "bike_storage", "free_parking", "parking", "snacks", "whiteboards", "standing_desk", "mail_service", "phone_booth"],
+
+        "images": [id1, id2, ...],
 
         "creator_id": 1,
 
@@ -233,7 +241,11 @@ Day - Sunday, Monday, Tuesday ... etc
 
             }
 
-        ]
+        ],
+
+        "amenties": ["free_coffee", "coffee", "free_printing", "conference_room", "outdoor_space", "extra_monitor", "nap_room", "pet_friendly", "kitchen", "bike_storage", "free_parking", "parking", "snacks", "whiteboards", "standing_desk", "mail_service", "phone_booth"],
+
+        "images": ["base641", "base642", ...]
     
 }
 
@@ -278,6 +290,10 @@ Day - Sunday, Monday, Tuesday ... etc
             }
 
         ],
+
+        "amenties": ["free_coffee", "coffee", "free_printing", "conference_room", "outdoor_space", "extra_monitor", "nap_room", "pet_friendly", "kitchen", "bike_storage", "free_parking", "parking", "snacks", "whiteboards", "standing_desk", "mail_service", "phone_booth"],
+
+        "images": [id1, id2, ...],
 
         "creator_id": 1,
 
@@ -334,7 +350,11 @@ Day - Sunday, Monday, Tuesday ... etc
 
             }
 
-        ]
+        ],
+
+        "amenties": ["free_coffee", "coffee", "free_printing", "conference_room", "outdoor_space", "extra_monitor", "nap_room", "pet_friendly", "kitchen", "bike_storage", "free_parking", "parking", "snacks", "whiteboards", "standing_desk", "mail_service", "phone_booth"],
+
+        "images": ["base641", "base642", ...]
     
 }
 
@@ -379,6 +399,10 @@ Day - Sunday, Monday, Tuesday ... etc
             }
 
         ],
+
+        "amenties": ["free_coffee", "coffee", "free_printing", "conference_room", "outdoor_space", "extra_monitor", "nap_room", "pet_friendly", "kitchen", "bike_storage", "free_parking", "parking", "snacks", "whiteboards", "standing_desk", "mail_service", "phone_booth"],
+
+        "images": [id1, id2, ...],
 
         "creator_id": 1,
 
