@@ -206,7 +206,13 @@ begin_work, end_work - working time from begin_work to end_work
 Day - Sunday, Monday, Tuesday ... etc
 
 {    
+       
+        "first_name": "fff",
+         
+        "last_name": "111",
 
+        "phone": "12223332",   
+  
         "email": "email",
 
         "password": "password",
