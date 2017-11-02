@@ -157,7 +157,7 @@ Each amenty described in two fields:
 
 # Get coworking bookings 
 
-**Route:** /bookings/get_bookings/<coworking_id>
+**Route:** /coworkings/get_bookings/<coworking_id>
 
 **Params:** ?limit=1&offset=10&date=date
 
