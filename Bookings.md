@@ -46,7 +46,7 @@
 
 * 403 - Forbidden
 
-# Create:
+# Extend booking for more time:
  
 **Route:** /bookings/extend_booking
 
@@ -90,7 +90,7 @@
 
 * 404 - Booking not found
 
-# Apply:
+# Apply booking extend request:
  
 **Route:** /bookings/apply_extend_request
 
