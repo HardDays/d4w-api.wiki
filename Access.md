@@ -184,3 +184,34 @@ or
 }
 
 * 404 - CWRK not found
+
+# Remove user access
+
+**Route:** /access/remove_user_access
+
+**Request:** POST
+
+**Headers:** [Authorization: token]
+
+**Body:**
+
+{
+
+    "user_id": 1
+
+}
+
+**Results:**
+
+* 200 - Ok:
+
+
+{
+
+   "status": "ok"
+
+}
+
+
+* 401 - Forbidden
+
