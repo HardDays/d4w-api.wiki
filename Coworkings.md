@@ -199,6 +199,121 @@ Each amenty described in two fields:
 
 * 403 - Unauthorized
 
+# Get coworking workers
+
+**Route:** /coworkings/get_workers/<coworking_id>
+
+**Params:** ?limit=1&offset=10
+
+**Request:** GET
+
+**Headers:** [Authorization: token]
+
+**Results:**
+
+* 200 - Ok:
+
+
+[
+
+    {
+
+        "id": 35,
+
+        "email": "admin",
+
+        "first_name": null,
+
+        "last_name": null,
+
+        "phone": null,
+
+        "image_id": null,
+
+        "created_at": "2017-09-22T14:48:25.090Z",
+
+        "updated_at": "2017-09-22T14:48:25.090Z",
+
+        "address": null,
+
+        "coworking_id": 2
+
+     },
+     ...
+]
+
+
+* 403 - Unauthorized
+* 404 - Cwrk not found
+
+# Get coworking worker requests
+
+**Route:** /coworkings/get_work_requests/<coworking_id>
+
+**Params:** ?limit=1&offset=10
+
+**Request:** GET
+
+**Headers:** [Authorization: token]
+
+**Results:**
+
+* 200 - Ok:
+
+
+[
+
+    {
+
+       "id": 3,
+
+       "user_id": 61,
+
+       "coworking_id": 22,
+
+        "created_at": "2017-11-06T11:52:20.788Z",
+
+        "updated_at": "2017-11-06T11:52:20.788Z"
+
+    },
+
+    ...
+]
+
+
+* 401 - Forbidden
+
+# Free worker
+
+**Route:** /coworkings/free_worker
+
+**Request:** POST
+
+**Headers:** [Authorization: token]
+
+**Body:**
+
+{
+
+    "worker_id": 1
+
+}
+
+**Results:**
+
+* 200 - Ok:
+
+
+{
+
+   "status": "ok"
+
+}
+
+
+* 401 - Forbidden
+
+
 # Create
  
 **Route:** /coworkings/create
