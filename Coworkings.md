@@ -201,7 +201,7 @@ Each amenty described in two fields:
 
 # Get coworking workers
 
-**Route:** /coworkings/get_workers/<coworking_id>
+**Route:** /coworkings/get_accessed_users/<coworking_id>
 
 **Params:** ?limit=1&offset=10
 
@@ -248,7 +248,7 @@ Each amenty described in two fields:
 
 # Get coworking worker requests
 
-**Route:** /coworkings/get_work_requests/<coworking_id>
+**Route:** /coworkings/get_access_requests/<coworking_id>
 
 **Params:** ?limit=1&offset=10
 
@@ -279,36 +279,6 @@ Each amenty described in two fields:
 
     ...
 ]
-
-
-* 401 - Forbidden
-
-# Free worker
-
-**Route:** /coworkings/free_worker
-
-**Request:** POST
-
-**Headers:** [Authorization: token]
-
-**Body:**
-
-{
-
-    "worker_id": 1
-
-}
-
-**Results:**
-
-* 200 - Ok:
-
-
-{
-
-   "status": "ok"
-
-}
 
 
 * 401 - Forbidden
