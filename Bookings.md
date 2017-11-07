@@ -12,11 +12,9 @@
 
         "coworking_id": 13,
 
-        "begin_work": "09:30",
+        "begin_date": "2017-11-08T13:00",
 
-        "end_work": "15:00",
-
-        "date": "21.01.2017"
+        "end_date": "2017-11-08T15:00"
 }
 
 **Results:**
@@ -33,11 +31,9 @@
 
         "confirmed": false,
 
-        "begin_work": "09:30",
+        "begin_date": "2017-11-08T13:00",
 
-        "end_work": "15:00",
-
-        "date": "2017-01-21T00:00:00.000Z",
+        "end_date": "2017-11-08T15:00",
 
         "created_at": "2017-09-24T09:21:07.287Z",
 
