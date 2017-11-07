@@ -8,6 +8,8 @@ Errors returned with 422 status as:
 
 }
 
+field1, field2 - names of fields of objects passed to server in body of POST request
+
 Possible values for errors:
 
 "EMPTY_FIELD" - value should be not null
