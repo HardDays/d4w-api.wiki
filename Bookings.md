@@ -12,6 +12,8 @@
 
         "coworking_id": 13,
 
+        "visitors_count": 1,
+
         "begin_date": "2017-11-08T13:00",
 
         "end_date": "2017-11-08T15:00"
@@ -30,6 +32,8 @@
         "user_id": 35,
 
         "confirmed": false,
+
+        "visitors_count": 1,
 
         "begin_date": "2017-11-08T13:00",
 
