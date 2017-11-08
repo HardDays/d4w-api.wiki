@@ -102,7 +102,38 @@
   ]
 
 }
-#
+
+# Get Rates
+
+**Route:** /users/get_rates/<user_id>
+
+**Request:** GET
+
+**Headers:** [Authorization: token]
+
+**Results:**
+
+* 200 - Ok:
+
+
+{
+        "id": 5,
+
+        "rated_by": 63,
+
+        "user_id": 66,
+
+        "score": "yes",
+
+        "created_at": "2017-11-08T14:37:54.792Z",
+
+        "updated_at": "2017-11-08T14:37:54.792Z"
+
+}
+
+*404 - Not found
+
+*403 - Forbidden
 
 # Get me
 
@@ -307,3 +338,45 @@
 }
 
 * 403 - Forbidden
+
+# Rate
+
+**Route:** /users/rate
+
+**Request:** POST
+
+**Headers:** [Authorization: token]
+
+**Body:**
+
+{
+
+        "user_id": 66,
+
+        "score": "yes" or "no" or "dont_know"
+
+}
+
+**Results:**
+
+* 200 - Ok:
+
+
+{
+        "id": 5,
+
+        "rated_by": 63,
+
+        "user_id": 66,
+
+        "score": "yes",
+
+        "created_at": "2017-11-08T14:37:54.792Z",
+
+        "updated_at": "2017-11-08T14:37:54.792Z"
+
+}
+
+*404 - Not found
+
+*403 - Forbidden
