@@ -93,7 +93,7 @@
 
 * 403 - Forbidden
 
-# Confirm Visit:
+# Confirm Finish:
  
 **Route:** /bookings/confirm_finish
 
