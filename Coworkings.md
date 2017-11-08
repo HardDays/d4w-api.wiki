@@ -155,6 +155,38 @@ Each amenty described in two fields:
 
 404 - Not found
 
+# Get Rates
+
+**Route:** /coworkings/get_rates/<coworking_id>
+
+**Request:** GET
+
+**Headers:** [Authorization: token]
+
+**Results:**
+
+* 200 - Ok:
+
+
+{
+        "id": 5,
+
+        "coworking_id": 66,
+
+        "user_id": 22,
+
+        "score": "yes",
+
+        "created_at": "2017-11-08T14:37:54.792Z",
+
+        "updated_at": "2017-11-08T14:37:54.792Z"
+
+}
+
+*404 - Not found
+
+*403 - Forbidden
+
 # Get coworking bookings 
 
 **Route:** /coworkings/get_bookings/<coworking_id>
@@ -511,3 +543,47 @@ Day - Sunday, Monday, Tuesday ... etc
 403 - Forbidden
 
 404 - Not found
+
+# Rate
+
+**Route:** /coworkings/rate
+
+**Request:** POST
+
+**Headers:** [Authorization: token]
+
+**Body:**
+
+{
+
+        "coworking_id": 66,
+
+        "user_id": 22,
+
+        "score": "yes" or "no" or "dont_know"
+
+}
+
+**Results:**
+
+* 200 - Ok:
+
+
+{
+        "id": 5,
+
+        "coworking_id": 66,
+
+        "user_id": 22,
+
+        "score": "yes",
+
+        "created_at": "2017-11-08T14:37:54.792Z",
+
+        "updated_at": "2017-11-08T14:37:54.792Z"
+
+}
+
+*404 - Not found
+
+*403 - Forbidden
