@@ -46,6 +46,101 @@
 
 * 403 - Forbidden
 
+# Confirm Visit:
+ 
+**Route:** /bookings/confirm_visit
+
+**Request:** POST
+
+**Headers:** [Authorization: token]
+
+**Body:**
+
+{
+
+        "booking_id": 25
+
+}
+
+**Results:**
+
+* 200 - Ok:
+
+{   
+        
+        "id": 25,
+
+        "coworking_id": 13,
+
+        "user_id": 35,
+
+        "is_visit_confirmed": true,
+
+        "is_closed": false,
+
+        "visitors_count": 1,
+
+        "begin_date": "2017-11-08T13:00",
+
+        "end_date": "2017-11-08T15:00",
+
+        "leave_time": null,
+
+        "created_at": "2017-09-24T09:21:07.287Z",
+
+        "updated_at": "2017-09-24T09:21:07.287Z"
+}
+
+* 403 - Forbidden
+
+# Confirm Visit:
+ 
+**Route:** /bookings/confirm_finish
+
+**Request:** POST
+
+**Headers:** [Authorization: token]
+
+**Body:**
+
+{
+
+        "booking_id": 25
+
+}
+
+**Results:**
+
+* 200 - Ok:
+
+{   
+        
+        "id": 25,
+
+        "coworking_id": 13,
+
+        "user_id": 35,
+
+        "is_visit_confirmed": true,
+
+        "is_closed": true,
+
+        "visitors_count": 1,
+
+        "begin_date": "2017-11-08T13:00",
+
+        "end_date": "2017-11-08T15:00",
+
+        "leave_time": "2017-11-08T15:05:59.235Z",
+
+        "created_at": "2017-09-24T09:21:07.287Z",
+
+        "updated_at": "2017-09-24T09:21:07.287Z"
+}
+
+* 403 - Forbidden
+
+
 # Extend booking for more time:
  
 **Route:** /bookings/extend_booking
