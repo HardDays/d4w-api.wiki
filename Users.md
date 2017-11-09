@@ -103,6 +103,37 @@
 
 }
 
+# Get My Rates
+
+**Route:** /users/get_my_rates
+
+**Request:** GET
+
+**Headers:** [Authorization: token]
+
+**Results:**
+
+* 200 - Ok:
+
+
+{
+
+        "id": 5,
+
+        "rated_by": 63,
+
+        "user_id": 66,
+
+        "score": "yes",
+
+        "created_at": "2017-11-08T14:37:54.792Z",
+
+        "updated_at": "2017-11-08T14:37:54.792Z"
+
+}
+
+*403 - Forbidden
+
 # Get Rates
 
 **Route:** /users/get_rates/<user_id>
@@ -277,6 +308,35 @@
 
 }
 
+# Change Password
+ 
+**Route:** /users/change_password
+
+**Request:** POST
+
+**Headers:** [Authorization: token]
+
+**Body:**
+
+{   
+
+        "old_password": "password",
+
+        "password": "password",
+
+        "password_confirmation": "password"
+
+}
+
+**Results:**
+
+* 200 - Ok:
+
+{
+
+       "status": "ok"
+
+}
 
 # Update Me
  
@@ -381,3 +441,20 @@
 *404 - Not found
 
 *403 - Forbidden
+
+# Delete Me
+
+**Route:** /users/delete_me
+
+**Request:** DELETE
+
+**Headers:** [Authorization: token]
+
+**Result:**
+
+* 200 - Ok
+{
+
+   "status": "ok"
+
+}
