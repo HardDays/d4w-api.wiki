@@ -116,7 +116,7 @@ or
 
 # Apply access request:
  
-**Route:** /access/request_access
+**Route:** /access/apply_request
 
 **Headers:** Authorization: token
 
