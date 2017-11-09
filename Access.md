@@ -34,7 +34,7 @@ or
   
 }
 
-404 - Not found
+* 404 - Not found
 
 # Get My Access
  
@@ -74,7 +74,7 @@ or
   
 }
 
-404 - Not found
+* 404 - Not found
 
 # Request reception access:
  
@@ -167,7 +167,7 @@ empty
 
 }
 
-*403 - Forbidden
+* 403 - Forbidden
 
 * 404 - Request not found
 
