@@ -145,6 +145,32 @@ or
 
 * 404 - Request not found
 
+# Remove access request:
+ 
+**Route:** /access/remove_request/<request_id>
+
+**Headers:** Authorization: token
+
+**Request:** DELETE
+
+**Body:**
+
+empty
+
+**Results:**
+
+* 200 - Ok:
+
+{   
+
+    "status": "ok"
+
+}
+
+*403 - Forbidden
+
+* 404 - Request not found
+
 # Grant access by user email
  
 **Route:** /access/grant_reception_access
