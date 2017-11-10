@@ -103,6 +103,23 @@
 
 }
 
+# Get
+
+**Route:** /users/check_email
+
+**Params:** ?email=fsfsd
+
+**Request:** GET
+
+**Results:**
+
+* 200 - Ok:
+{
+
+     "exists": true
+
+}
+
 # Get My Rates
 
 **Route:** /users/get_my_rates
