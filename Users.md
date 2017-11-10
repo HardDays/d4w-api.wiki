@@ -114,6 +114,7 @@
 **Results:**
 
 * 200 - Ok:
+
 {
 
      "exists": true
