@@ -103,7 +103,7 @@
 
 }
 
-# Get
+# Check Email
 
 **Route:** /users/check_email
 
