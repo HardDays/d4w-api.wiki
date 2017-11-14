@@ -326,6 +326,25 @@
 
 }
 
+# Forgot Password
+ 
+**Route:** /users/forgot_password
+
+**Request:** POST
+
+**Body:**
+
+{   
+
+     "email": "dasasddsa@sfssfd.ru"
+
+}
+
+**Results:**
+
+* 200 - OK
+* 404 - Not found
+
 # Change Password
  
 **Route:** /users/change_password
