@@ -83,6 +83,8 @@
         "begin_date": "2017-11-08T13:00",
 
         "end_date": "2017-11-08T15:00",
+     
+        "visit_time: "2017-11-08T13:00",
 
         "leave_time": null,
 
