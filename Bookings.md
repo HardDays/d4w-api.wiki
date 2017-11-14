@@ -1,3 +1,43 @@
+# Get:
+ 
+**Route:** /bookings/get/<booking_id>
+
+**Request:** GET
+
+**Headers:** [Authorization: token]
+
+**Results:**
+
+* 200 - Ok:
+
+{   
+        
+        "id": 25,
+
+        "coworking_id": 13,
+
+        "user_id": 35,
+
+        "confirmed": false,
+
+        "visitors_count": 1,
+
+        "begin_date": "2017-11-08T13:00",
+
+        "end_date": "2017-11-08T15:00",
+
+        "visit_time: "2017-11-08T13:00",
+
+        "leave_time": null,
+
+
+        "created_at": "2017-09-24T09:21:07.287Z",
+
+        "updated_at": "2017-09-24T09:21:07.287Z"
+}
+
+* 403 - Forbidden
+
 # Create:
  
 **Route:** /bookings/create
@@ -38,6 +78,10 @@
         "begin_date": "2017-11-08T13:00",
 
         "end_date": "2017-11-08T15:00",
+
+        "visit_time: null,
+
+        "leave_time": null,
 
         "created_at": "2017-09-24T09:21:07.287Z",
 
