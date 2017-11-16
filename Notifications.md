@@ -21,7 +21,8 @@ Events sent to coworking receptionists and creators
 
 ## Example in Angular:
 
-`export class AppComponent {
+``
+export class AppComponent {
   title = 'app';
   constructor(private ng2cable: Ng2Cable,
               private broadcaster: Broadcaster) {
@@ -40,4 +41,4 @@ Events sent to coworking receptionists and creators
       );
   }
 }
-`
+``
