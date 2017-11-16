@@ -30,7 +30,7 @@ Each event described by two fields - _event_type_ string and _boooking_ object
       this.ng2cable.subscribe('wss://d4w-api.herokuapp.com/cable?token=13f5781b93c2bf788265c76bd6e53932c9f09fc5fb1cfdf185454a54cd0dbda1', 'BookingsChannel');
       this.broadcaster.on<JSON>('BookingsChannel').subscribe(
         message => {
-          console.log(message['type']);
+          console.log(message['event_type']);
           console.log(message['booking']);
           if (message['event_type'] == 'created'){
               //do something
