@@ -1,0 +1,43 @@
+# Bookings notifications
+
+## Channel Name
+
+BookingsChannel
+
+## Subscription parameters
+
+* token
+
+## Description
+
+Events sent to coworking receptionists and creators 
+
+## Events
+
+1. Booking created - _event_type_: "created"
+2. 15 minutes before booking start - _event_type_: "before_start"
+3. 10 minutes after booking start - _event_type_: "after_start"
+4. 5 minutes before booking finish - _event_type_: "before_finish"
+
+## Example in Angular:
+
+`export class AppComponent {
+  title = 'app';
+  constructor(private ng2cable: Ng2Cable,
+              private broadcaster: Broadcaster) {
+      this.ng2cable.subscribe('wss://d4w-api.herokuapp.com/cable?token=13f5781b93c2bf788265c76bd6e53932c9f09fc5fb1cfdf185454a54cd0dbda1', 'BookingsChannel');
+      this.broadcaster.on<JSON>('BookingsChannel').subscribe(
+        message => {
+          console.log(message['type']);
+          console.log(message['booking']);
+          if (message['type'] == 'created'){
+              //do something
+          }else if (message['type'] == 'before_start'){
+              //do something
+          }
+          
+        }
+      );
+  }
+}
+`
