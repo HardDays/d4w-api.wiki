@@ -10,7 +10,9 @@ BookingsChannel
 
 ## Description
 
-Events sent to coworking receptionists and creators 
+Events sent to coworking receptionists and creators.
+
+Each event described by two fields - _event_type_ string and _boooking_ object
 
 ## Events
 
