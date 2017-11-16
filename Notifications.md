@@ -32,9 +32,9 @@ Each event described by two fields - _event_type_ string and _boooking_ object
         message => {
           console.log(message['type']);
           console.log(message['booking']);
-          if (message['type'] == 'created'){
+          if (message['event_type'] == 'created'){
               //do something
-          }else if (message['type'] == 'before_start'){
+          }else if (message['event_type'] == 'before_start'){
               //do something
           }
           
