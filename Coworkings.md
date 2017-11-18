@@ -68,6 +68,8 @@ begin_work, end_work - working time from begin_work to end_work
 
         "images": [id1, id2, ...],
 
+        "image_id": 222,
+
         "creator_id": 1,
 
         "created_at": "2017-09-24T09:21:07.287Z",
@@ -145,6 +147,8 @@ Each amenty described in two fields:
         "amenties": ["free_coffee", "coffee", "free_printing", "conference_room", "outdoor_space", "extra_monitor", "nap_room", "pet_friendly", "kitchen", "bike_storage", "free_parking", "parking", "snacks", "whiteboards", "standing_desk", "mail_service", "phone_booth"],
 
         "images": [id1, id2, ...],
+
+        "image_id": 222,
 
         "creator_id": 1,
 
@@ -374,7 +378,9 @@ Day - Sunday, Monday, Tuesday ... etc
 
         "amenties": ["free_coffee", "coffee", "free_printing", "conference_room", "outdoor_space", "extra_monitor", "nap_room", "pet_friendly", "kitchen", "bike_storage", "free_parking", "parking", "snacks", "whiteboards", "standing_desk", "mail_service", "phone_booth"],
 
-        "images": ["base641", "base642", ...]
+        "images": ["base641", "base642", ...],
+
+        "image": "base64"
     
 }
 
@@ -423,6 +429,8 @@ Day - Sunday, Monday, Tuesday ... etc
         "amenties": ["free_coffee", "coffee", "free_printing", "conference_room", "outdoor_space", "extra_monitor", "nap_room", "pet_friendly", "kitchen", "bike_storage", "free_parking", "parking", "snacks", "whiteboards", "standing_desk", "mail_service", "phone_booth"],
 
         "images": [id1, id2, ...],
+ 
+         "image_id": 222,
 
         "creator_id": 1,
 
@@ -483,8 +491,10 @@ Day - Sunday, Monday, Tuesday ... etc
 
         "amenties": ["free_coffee", "coffee", "free_printing", "conference_room", "outdoor_space", "extra_monitor", "nap_room", "pet_friendly", "kitchen", "bike_storage", "free_parking", "parking", "snacks", "whiteboards", "standing_desk", "mail_service", "phone_booth"],
 
-        "images": ["base641", "base642", ...]
+        "images": ["base641", "base642", ...],
     
+        "image": "base64"
+
 }
 
 **Results:**
@@ -532,6 +542,8 @@ Day - Sunday, Monday, Tuesday ... etc
         "amenties": ["free_coffee", "coffee", "free_printing", "conference_room", "outdoor_space", "extra_monitor", "nap_room", "pet_friendly", "kitchen", "bike_storage", "free_parking", "parking", "snacks", "whiteboards", "standing_desk", "mail_service", "phone_booth"],
 
         "images": [id1, id2, ...],
+
+        "image_id": 222,
 
         "creator_id": 1,
 
