@@ -30,7 +30,8 @@
 
         "leave_time": null,
 
-
+        "seat_number": 3,
+    
         "created_at": "2017-09-24T09:21:07.287Z",
 
         "updated_at": "2017-09-24T09:21:07.287Z"
@@ -83,6 +84,8 @@
 
         "leave_time": null,
 
+        "seat_number": 3,
+
         "created_at": "2017-09-24T09:21:07.287Z",
 
         "updated_at": "2017-09-24T09:21:07.287Z"
@@ -132,6 +135,8 @@
 
         "leave_time": null,
 
+        "seat_number": 3,
+
         "created_at": "2017-09-24T09:21:07.287Z",
 
         "updated_at": "2017-09-24T09:21:07.287Z"
@@ -178,6 +183,8 @@
         "end_date": "2017-11-08T15:00",
 
         "leave_time": "2017-11-08T15:05:59.235Z",
+
+        "seat_number": 3,
 
         "created_at": "2017-09-24T09:21:07.287Z",
 
