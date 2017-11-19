@@ -6,7 +6,7 @@
 
 **Headers:** [Authorization: token]
 
-**Params:** ?limit=10&offset=10&creator_id=1&full_name=aaa&description=bbb&address=ccc&additional_info=ddd&begin_work=10:20&end_work=15:30&working_days[]=Monday&working_days[]=Sunday&free=true&date=25.01.1994&lat=10.2&lng=20.3&radius=1
+**Params:** ?limit=10&offset=10&creator_id=1&full_name=aaa&description=bbb&address=ccc&additional_info=ddd&begin_work=10:20&end_work=15:30&working_days[]=Monday&working_days[]=Sunday&free=true&begin_date=25.01.1994&end_date=25.01.1994&lat=10.2&lng=20.3&radius=1
 
 radius in km
 
