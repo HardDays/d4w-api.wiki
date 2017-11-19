@@ -20,6 +20,9 @@ Each event described by two fields - _event_type_ string and _boooking_ object
 2. 15 minutes before booking start - _event_type_: "before_start"
 3. 10 minutes after booking start - _event_type_: "after_start"
 4. 5 minutes before booking finish - _event_type_: "before_finish"
+5. User cancel booking - _event_type_: "cancel"
+6. User add more time to booking - _event_type_: "extending"
+7. User want to leave coworking - _event_type_: "leaving"
 
 ## Example in Angular:
 
