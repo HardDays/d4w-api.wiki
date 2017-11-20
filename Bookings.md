@@ -18,7 +18,13 @@
 
         "user_id": 35,
 
-        "confirmed": false,
+        "is_visit_confirmed": false,
+
+        "is_user_canceling" : false,
+
+        "is_user_leaving": false,
+
+        "is_extend_pending" : false,
 
         "visitors_count": 1,
 
@@ -72,7 +78,13 @@
 
         "user_id": 35,
 
-        "confirmed": false,
+        "is_visit_confirmed": false,
+
+        "is_user_canceling" : false,
+
+        "is_user_leaving": false,
+
+        "is_extend_pending" : false,
 
         "visitors_count": 1,
 
@@ -125,6 +137,12 @@
 
         "is_closed": false,
 
+        "is_user_canceling" : false,
+
+        "is_user_leaving": false,
+
+        "is_extend_pending" : false,
+
         "visitors_count": 1,
 
         "begin_date": "2017-11-08T13:00",
@@ -175,6 +193,12 @@
         "is_visit_confirmed": true,
 
         "is_closed": true,
+
+        "is_user_canceling" : false,
+
+        "is_user_leaving": false,
+
+        "is_extend_pending" : false,
 
         "visitors_count": 1,
 
@@ -238,6 +262,56 @@
 
 * 404 - Booking not found
 
+# Cancel booking
+ 
+**Route:** /bookings/cancel_booking
+
+**Headers:** Authorization: token
+
+**Request:** POST
+
+**Body:**
+
+{   
+
+    "booking_id": 22
+
+}
+
+
+**Results:**
+
+* 200 - Ok:
+
+* 403 - Forbidden
+
+* 404 - Booking not found
+
+# Leave coworking
+ 
+**Route:** /bookings/leave_coworking
+
+**Headers:** Authorization: token
+
+**Request:** POST
+
+**Body:**
+
+{   
+
+    "booking_id": 22
+
+}
+
+
+**Results:**
+
+* 200 - Ok:
+
+* 403 - Forbidden
+
+* 404 - Booking not found
+
 # Apply booking extend request:
  
 **Route:** /bookings/apply_extend_request
@@ -265,7 +339,7 @@
 
 }
 
-*403 - Forbidden
+* 403 - Forbidden
 
 * 404 - Request not found
 
