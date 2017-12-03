@@ -173,6 +173,7 @@ begin_work, end_work - working time from begin_work to end_work
   ]
 
 }
+
 Each amenty described in two fields:
 
 "name": - type of amenty
