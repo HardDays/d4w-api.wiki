@@ -45,6 +45,36 @@
 
 * 403 - Forbidden
 
+# Get Extend Requests:
+ 
+**Route:** /bookings/get_extend_requests/<booking_id>
+
+**Request:** GET
+
+**Headers:** [Authorization: token]
+
+**Results:**
+
+* 200 - Ok:
+
+{   
+        
+        "id": 25,
+
+        "booking_id": 13,
+
+        "user_id": 35,
+
+        "extend_time": "02:25",
+    
+        "created_at": "2017-09-24T09:21:07.287Z",
+
+        "updated_at": "2017-09-24T09:21:07.287Z"
+}
+
+* 403 - Forbidden
+
+
 # Create:
  
 **Route:** /bookings/create
