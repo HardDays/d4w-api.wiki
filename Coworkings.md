@@ -194,7 +194,9 @@ Each amenty described in two fields:
 **Results**
 
 200 - Ok
+
 {
+
     "income": [
 
         {
