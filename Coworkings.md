@@ -181,6 +181,71 @@ Each amenty described in two fields:
 "description" - description
 
 
+# Get Stat
+ 
+**Route:** /coworkings/get_stat/<coworking_id>
+
+**Request:** GET
+
+**Headers:** [Authorization: token]
+
+**Params:** ?begin_date=01.11.2017&end_date=07.12.2017
+
+**Results**
+
+200 - Ok
+{
+    "income": [
+
+        {
+
+            "date": "11.01.2017",
+
+            "income": 12.33
+
+        },
+
+        {
+
+            "date": "12.01.2017",
+
+            "income": 222.33
+
+        },
+
+        ...
+
+    ]
+
+    "visitors": [
+
+        {
+
+            "date": "11.01.2017",
+
+            "visitors": 0
+
+        },
+
+        {
+
+            "date": "12.01.2017",
+
+            "visitors": 0
+
+        },
+
+        ...
+
+    ],
+
+    "currency": "RUB",
+
+    "total_income": 0.8,
+
+    "total_visitors": 4
+}
+
 # Get
  
 **Route:** /coworkings/get/<coworking_id>
