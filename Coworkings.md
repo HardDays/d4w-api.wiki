@@ -86,6 +86,26 @@ Each amenty described in two fields:
 
 "description" - description
 
+# Get Free Seats
+ 
+**Route:** /coworkings/get_free_seats/<id>
+
+**Request:** GET
+
+**Params:** ?begin_date=05.10.2018&end_date=07.10.2018
+
+begin_date, end_date - date range
+
+**Results:**
+
+* 200 - Ok:
+
+{
+
+"free_seats": 123
+
+}
+
 # Get all paged
  
 **Route:** /coworkings/get_all_paged
