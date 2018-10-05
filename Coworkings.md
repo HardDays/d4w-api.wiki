@@ -86,9 +86,9 @@ Each amenty described in two fields:
 
 "description" - description
 
-# Get Free Seats
+# Get free seats
  
-**Route:** /coworkings/get_free_seats/<id>
+**Route:** /coworkings/get_free_seats/<coworking_id>
 
 **Request:** GET
 
